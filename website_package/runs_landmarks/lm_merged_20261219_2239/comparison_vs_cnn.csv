@@ -1,0 +1,4 @@
+source,n,cnn_acc,cnn_macroF1,landmarks_acc,landmarks_macroF1
+all,1719,0.975,0.9746,0.943,0.9564
+main,1119,0.9625,0.9613,0.9705,0.9727
+ext,600,0.9983,0.9982,0.8917,0.9215

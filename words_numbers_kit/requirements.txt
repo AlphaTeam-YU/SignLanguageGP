@@ -1,0 +1,7 @@
+mediapipe
+torch
+numpy
+opencv-python
+pyyaml
+pandas
+openpyxl

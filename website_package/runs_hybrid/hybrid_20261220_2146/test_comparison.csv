@@ -1,0 +1,6 @@
+model,all,main,ext,macro_f1
+CNN only,0.9732,0.9598,0.9983,0.9727
+CNN on hand crop (full image if no hand),0.968,0.9598,0.9833,0.9675
+Landmarks only (miss = wrong),0.943,0.9705,0.8917,0.9564
+"Hybrid (w=0.5, CNN input = full)",0.9872,0.9839,0.9933,0.9867
+"Landmarks first, else CNN (w=1)",0.9703,0.9759,0.96,0.9699
