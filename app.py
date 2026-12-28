@@ -4,26 +4,12 @@ import numpy as np
 from PIL import Image, ImageDraw
 import streamlit as st
 
-try:
-    from bridge_inference import (
-        RONFS,
-        predict_letter_rgb,
-        predict_word_video,
-        reset_letter_session,
-    )
-    BRIDGE_AVAILABLE = True
-except ModuleNotFoundError:
-    BRIDGE_AVAILABLE = False
-    RONFS = []
-
-    def predict_letter_rgb(*args, **kwargs):
-        return None, "Cloud demo mode: letter weights are not bundled."
-
-    def predict_word_video(*args, **kwargs):
-        return None, "Cloud demo mode: word weights are not bundled."
-
-    def reset_letter_session(*args, **kwargs):
-        return None
+from bridge_inference import (
+    BONES,
+    predict_letter_rgb,
+    predict_word_video,
+    reset_letter_session,
+)
 
 BASE_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = BASE_DIR / "assets"

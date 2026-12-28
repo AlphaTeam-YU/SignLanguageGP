@@ -1,0 +1,117 @@
+{
+ "run": "merged_cnn_20261219_1946",
+ "config": {
+  "IMG_SIZE": 128,
+  "RESIZE_MODE": "pad",
+  "BATCH_SIZE": 64,
+  "EPOCHS": 80,
+  "LR": 0.001,
+  "WARMUP_EPOCHS": 3,
+  "WEIGHT_DECAY": 0.01,
+  "LABEL_SMOOTH": 0.05,
+  "PATIENCE": 8,
+  "USE_SE": true,
+  "STAGES": [
+   [
+    48,
+    2,
+    2
+   ],
+   [
+    96,
+    2,
+    2
+   ],
+   [
+    192,
+    2,
+    2
+   ],
+   [
+    320,
+    2,
+    2
+   ]
+  ],
+  "SEED": 42,
+  "LOSS": "focal",
+  "FOCAL_GAMMA": 1.5,
+  "MIXUP_ALPHA": 0.2,
+  "MIXUP_PROB": 0.5,
+  "USE_EMA": true,
+  "EMA_MOMENTUM": 0.99,
+  "USE_TTA": true,
+  "USE_FLIP": true,
+  "n_train": 8016,
+  "n_val": 1719,
+  "n_test": 1719,
+  "classes": [
+   "Ain",
+   "Al",
+   "Alef",
+   "Beh",
+   "Dad",
+   "Dal",
+   "Feh",
+   "Ghain",
+   "Hah",
+   "Heh",
+   "Jeem",
+   "Kaf",
+   "Khah",
+   "Laa",
+   "Lam",
+   "Meem",
+   "Noon",
+   "Qaf",
+   "Reh",
+   "Sad",
+   "Seen",
+   "Sheen",
+   "Tah",
+   "Teh",
+   "Teh_Marbuta",
+   "Thal",
+   "Theh",
+   "Waw",
+   "Yeh",
+   "Zah",
+   "Zain"
+  ]
+ },
+ "val": {
+  "split": "val",
+  "n": 1719,
+  "accuracy": 0.9685863874345549,
+  "top3": 0.9930191972076788,
+  "macro_f1": 0.9678423663864603,
+  "balanced_acc": 0.9684352117689725
+ },
+ "test": {
+  "split": "test",
+  "n": 1719,
+  "accuracy": 0.9744037230948226,
+  "top3": 0.9941826643397323,
+  "macro_f1": 0.9737986408158704,
+  "balanced_acc": 0.9739176968584222,
+  "tta": true,
+  "acc_ci95": [
+   0.9668411867364747,
+   0.9813845258871436
+  ]
+ },
+ "best_epoch": 57,
+ "epochs_run": 65,
+ "test_by_source": {
+  "main": {
+   "n": 1119,
+   "accuracy": 0.9624664879356568,
+   "macro_f1": 0.9610229410825838
+  },
+  "ext": {
+   "n": 600,
+   "accuracy": 0.9966666666666667,
+   "macro_f1": 0.9962916414529317
+  }
+ }
+}

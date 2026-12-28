@@ -1,0 +1,79 @@
+{
+ "IMG_SIZE": 128,
+ "RESIZE_MODE": "pad",
+ "BATCH_SIZE": 64,
+ "EPOCHS": 80,
+ "LR": 0.001,
+ "WARMUP_EPOCHS": 3,
+ "WEIGHT_DECAY": 0.01,
+ "LABEL_SMOOTH": 0.05,
+ "PATIENCE": 8,
+ "USE_SE": true,
+ "STAGES": [
+  [
+   48,
+   2,
+   2
+  ],
+  [
+   96,
+   2,
+   2
+  ],
+  [
+   192,
+   2,
+   2
+  ],
+  [
+   320,
+   2,
+   2
+  ]
+ ],
+ "SEED": 42,
+ "LOSS": "focal",
+ "FOCAL_GAMMA": 1.5,
+ "MIXUP_ALPHA": 0.2,
+ "MIXUP_PROB": 0.5,
+ "USE_EMA": true,
+ "EMA_MOMENTUM": 0.99,
+ "USE_TTA": true,
+ "USE_FLIP": true,
+ "n_train": 8016,
+ "n_val": 1719,
+ "n_test": 1719,
+ "classes": [
+  "Ain",
+  "Al",
+  "Alef",
+  "Beh",
+  "Dad",
+  "Dal",
+  "Feh",
+  "Ghain",
+  "Hah",
+  "Heh",
+  "Jeem",
+  "Kaf",
+  "Khah",
+  "Laa",
+  "Lam",
+  "Meem",
+  "Noon",
+  "Qaf",
+  "Reh",
+  "Sad",
+  "Seen",
+  "Sheen",
+  "Tah",
+  "Teh",
+  "Teh_Marbuta",
+  "Thal",
+  "Theh",
+  "Waw",
+  "Yeh",
+  "Zah",
+  "Zain"
+ ]
+}

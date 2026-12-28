@@ -1,0 +1,88 @@
+data:
+  num_frames: 30
+  num_features: 378
+extraction:
+  model_complexity: 1
+  pose_landmarks: 33
+  face_landmarks: 40
+  hand_landmarks: 21
+  face_indices:
+  - 61
+  - 40
+  - 37
+  - 0
+  - 267
+  - 270
+  - 291
+  - 321
+  - 314
+  - 17
+  - 84
+  - 91
+  - 78
+  - 82
+  - 13
+  - 312
+  - 308
+  - 317
+  - 14
+  - 87
+  - 33
+  - 160
+  - 158
+  - 133
+  - 153
+  - 144
+  - 362
+  - 385
+  - 387
+  - 263
+  - 373
+  - 380
+  - 70
+  - 105
+  - 66
+  - 107
+  - 300
+  - 334
+  - 296
+  - 336
+  backend: auto
+  frame_selection: uniform
+  max_side: 640
+  frame_stride: 1
+  model_asset_path: holistic_landmarker.task
+trim:
+  mode: wrist_raised
+  min_visibility: 0.5
+  margin_frames: 3
+  min_active_frames: 5
+normalization:
+  left_shoulder_idx: 11
+  right_shoulder_idx: 12
+  eps: 1.0e-06
+  use_z_in_scale: false
+  min_visibility: 0.5
+  frame_width: null
+  frame_height: null
+  output_x_name: X_words_norm.npy
+  output_y_name: y_words.npy
+dataset:
+  signer_regex: ^(signer[_\-\s]?)?\d+$
+  video_exts:
+  - .mp4
+  - .avi
+  - .mov
+  - .mkv
+  - .webm
+  frame_exts:
+  - .jpg
+  - .jpeg
+  - .png
+  - .bmp
+  signs:
+    include: null
+    min_id: null
+    max_id: null
+  label_names_csv: null
+  drop_duplicates: true

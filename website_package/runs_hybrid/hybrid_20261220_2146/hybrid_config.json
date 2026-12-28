@@ -1,0 +1,72 @@
+{
+ "w": 0.5,
+ "cnn_input": "full image",
+ "cnn_run": "merged_cnn_20261219_1946",
+ "landmark_run": "lm_merged_20261219_2239",
+ "classes": [
+  "Ain",
+  "Al",
+  "Alef",
+  "Beh",
+  "Dad",
+  "Dal",
+  "Feh",
+  "Ghain",
+  "Hah",
+  "Heh",
+  "Jeem",
+  "Kaf",
+  "Khah",
+  "Laa",
+  "Lam",
+  "Meem",
+  "Noon",
+  "Qaf",
+  "Reh",
+  "Sad",
+  "Seen",
+  "Sheen",
+  "Tah",
+  "Teh",
+  "Teh_Marbuta",
+  "Thal",
+  "Theh",
+  "Waw",
+  "Yeh",
+  "Zah",
+  "Zain"
+ ],
+ "verdict": "DECISION: use the hybrid (significantly better than the CNN alone)",
+ "test": {
+  "CNN only": {
+   "all": 0.9732,
+   "main": 0.9598,
+   "ext": 0.9983,
+   "macro_f1": 0.9727
+  },
+  "CNN on hand crop (full image if no hand)": {
+   "all": 0.968,
+   "main": 0.9598,
+   "ext": 0.9833,
+   "macro_f1": 0.9675
+  },
+  "Landmarks only (miss = wrong)": {
+   "all": 0.943,
+   "main": 0.9705,
+   "ext": 0.8917,
+   "macro_f1": 0.9564
+  },
+  "Hybrid (w=0.5, CNN input = full)": {
+   "all": 0.9872,
+   "main": 0.9839,
+   "ext": 0.9933,
+   "macro_f1": 0.9867
+  },
+  "Landmarks first, else CNN (w=1)": {
+   "all": 0.9703,
+   "main": 0.9759,
+   "ext": 0.96,
+   "macro_f1": 0.9699
+  }
+ }
+}
